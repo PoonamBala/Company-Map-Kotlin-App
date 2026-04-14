@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Text view to display popup content -->
+    <TextView
+        android:id="@+id/popupTextView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Popup Text"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:paddingBottom="10sp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@android:color/black" />
+
+    <ImageView
+        android:id="@+id/dooraccess"
+        android:layout_width="35dp"
+        android:layout_height="40dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/dooraccess"
+        android:layout_gravity="center"
+        android:paddingTop="10sp"/>
+
+    <TextView
+        android:id="@+id/popupTextView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Popup Text"
+        android:textSize="18sp"
+        android:paddingBottom="10sp"
+        android:textColor="@android:color/holo_green_dark"
+        android:layout_gravity="center"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@android:color/black" />
+
+    <ImageView
+        android:id="@+id/available"
+        android:layout_width="35dp"
+        android:layout_height="45dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/available"
+        android:layout_gravity="center"
+        android:paddingTop="10sp"/>
+
+    <TextView
+        android:id="@+id/popupTextView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Popup Text"
+        android:textSize="18sp"
+        android:padding="10sp"
+        android:textColor="@android:color/holo_red_dark"
+        android:layout_gravity="center"/>
+
+    <!-- Add other UI components as needed for your popup -->
+
+</LinearLayout>

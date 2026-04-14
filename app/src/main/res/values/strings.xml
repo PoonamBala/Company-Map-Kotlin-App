@@ -1,0 +1,93 @@
+<resources>
+<string name="app_name">Location Selector</string>
+<string name="select_from_location">Select From Location</string>
+<string-array name="from_locations">
+    <item>Ram</item>
+    <item>Bhas</item>
+    <item>Sat</item>
+    <item>Openbay1</item>
+    <item>Openbay2</item>
+    <item>Common</item>
+    <item>Cafe</item>
+    <item>Mens2</item>
+    <item>Womens2</item>
+    <item>Conf1</item>
+    <item>Conf2</item>
+    <item>Sud</item>
+    <item>AK</item>
+    <item>O3</item>
+    <item>O3C0</item>
+    <item>O3C1</item>
+    <item>O2</item>
+    <item>O2C0</item>
+    <item>O2C1</item>
+    <item>O1</item>
+    <item>O1C0</item>
+    <item>O1C1</item>
+    <item>O0</item>
+    <item>O0C0</item>
+    <item>M1</item>
+    <item>M2</item>
+    <item>M3</item>
+    <item>C1</item>
+    <item>C2</item>
+    <item>O7</item>
+    <item>O8</item>
+    <item>O9</item>
+    <item>Mens1</item>
+    <item>Womens1</item>
+    <item>Reception</item>
+    <item>E1</item>
+    <item>E2</item>
+    <item>IT</item>
+    <item>Train</item>
+    <item>LnD</item>
+    <item>Office</item>
+    <!-- Add more locations as needed -->
+</string-array>
+<string name="select_to_location">Select To Location</string>
+<string-array name="to_locations">
+    <item>Ram</item>
+    <item>Bhas</item>
+    <item>Sat</item>
+    <item>Openbay1</item>
+    <item>Openbay2</item>
+    <item>Common</item>
+    <item>Cafe</item>
+    <item>Mens2</item>
+    <item>Womens2</item>
+    <item>Conf1</item>
+    <item>Conf2</item>
+    <item>Sud</item>
+    <item>AK</item>
+    <item>O3</item>
+    <item>O3C0</item>
+    <item>O3C1</item>
+    <item>O2</item>
+    <item>O2C0</item>
+    <item>O2C1</item>
+    <item>O1</item>
+    <item>O1C0</item>
+    <item>O1C1</item>
+    <item>O0</item>
+    <item>O0C0</item>
+    <item>M1</item>
+    <item>M2</item>
+    <item>M3</item>
+    <item>C1</item>
+    <item>C2</item>
+    <item>O7</item>
+    <item>O8</item>
+    <item>O9</item>
+    <item>Mens1</item>
+    <item>Womens1</item>
+    <item>Reception</item>
+    <item>E1</item>
+    <item>E2</item>
+    <item>IT</item>
+    <item>Train</item>
+    <item>LnD</item>
+    <item>Office</item>
+    <!-- Add more locations as needed -->
+</string-array>
+</resources>

@@ -2,7 +2,9 @@ Company Map Kotlin App is an Android application designed for indoor office navi
 
 This project is useful for navigating internal office areas such as meeting rooms, cabins, reception, training rooms, restrooms, cafe areas, and open bays.
 
+
 Features:
+
 Select From and To locations using dropdown menus
 View labeled markers for important office locations
 Draw indoor navigation paths directly on the office map
@@ -11,6 +13,7 @@ Estimate travel time for the selected path
 Manage multiple office destinations like reception, IT, training, cafe, office rooms, and washrooms
 
 Tools and Technologies Used:
+
 Kotlin for Android app development
 Android Studio as the development environment
 Android SDK
@@ -24,6 +27,7 @@ Jetpack / AndroidX libraries
 Gradle Kotlin DSL for build configuration
 
 How It Works:
+
 The user selects a starting location and destination.
 The app maps those selected places to predefined coordinates.
 It draws the route on the company floor map using canvas lines.
